@@ -31,6 +31,8 @@ Además, incorpora un carrito de compras interactivo desarrollado con JavaScript
 - Almacenamiento del carrito mediante localStorage.
 - Recuperación de los productos guardados al volver a ingresar a la página.
 - Opción para vaciar el carrito.
+- Opción para eliminar productos individualmente del carrito.
+- Actualización automática del total y la cantidad al eliminar productos.
 
 ## Estructura del proyecto
 
